@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fastapi-poc
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fastapi-poc
+  template:
+    metadata:
+      labels:
+        app: fastapi-poc
+    spec:
+      containers:
+      - name: api
+        image: python:3.11-slim
+        command: ["python","-m","http.server","8000"]
+        ports:
+        - containerPort: 8000
