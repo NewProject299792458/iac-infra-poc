@@ -1,7 +1,6 @@
 # IaC Infra POC (Terraform + K8s)
 
-Minimal IaC examples for AWS (RDS Aurora Postgres, SQS, SNS) and Kubernetes manifests for FastAPI services.
-**NOTE:** Requires your AWS account and credentials.
+
 
 ## Terraform
 ```bash
@@ -16,3 +15,4 @@ Fill variables in `terraform/terraform.tfvars`.
 kubectl apply -f k8s/fastapi-deploy.yaml
 kubectl apply -f k8s/fastapi-svc.yaml
 ```
+
